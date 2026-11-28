@@ -358,5 +358,55 @@
       [-189, 83, 560],
       [-187, 86, 563]
     ]
+  },
+  {
+    "label": "[Unnamed Village BGA] Portal Room",
+    "displayLabel": false,
+    "type": "ugRoom",
+    "shape": "cuboid",
+    "corners": [
+      [307, 119, -370],
+      [310, 122, -366]
+    ]
+  },
+  {
+    "label": "Bath Grinder Arch Portal Room",
+    "displayLabel": false,
+    "type": "ugRoom",
+    "shape": "cuboid",
+    "corners": [
+      [356, 119, -443],
+      [359, 122, -439]
+    ]
+  },
+  {
+    "label": "Fire-Ice Path Portal Room",
+    "displayLabel": false,
+    "type": "ugRoom",
+    "shape": "cuboid",
+    "corners": [
+      [-361, 81, 219],
+      [-358, 84, 222]
+    ]
+  },
+  {
+    "label": "[Unnamed Village FI1] Portal Room",
+    "displayLabel": false,
+    "type": "ugRoom",
+    "shape": "cuboid",
+    "corners": [
+      [-326, 108, 282],
+      [-330, 111, 285]
+    ]
+  },
+  {
+    "label": "[Unnamed Village FI1] Portal Room",
+    "displayLabel": false,
+    "type": "ugRoom",
+    "shape": "cuboid",
+    "corners": [
+      [-381, 111, 299],
+      [-379, 114, 302]
+    ]
   }
 ]

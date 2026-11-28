@@ -261,9 +261,9 @@
   {
     "quantity": 2,
     "type": "conn",
-    "orientation": "x",
+    "orientation": "z",
     "deprecated": false,
-    "location": [-459, 68, 104.5]
+    "location": [-461.5, 68, 106]
   },
   {
     "quantity": 2,
@@ -474,5 +474,89 @@
     "orientation": "x",
     "deprecated": false,
     "location": [-201, 79, 633.5]
+  },
+  {
+    "quantity": 2,
+    "type": "conn",
+    "orientation": "z",
+    "deprecated": false,
+    "location": [308.5, 120, -365]
+  },
+  {
+    "quantity": 2,
+    "type": "conn",
+    "orientation": "x",
+    "deprecated": false,
+    "location": [312, 120, -367.5]
+  },
+  {
+    "quantity": 2,
+    "type": "conn",
+    "orientation": "z",
+    "deprecated": false,
+    "location": [357.5, 120, -437]
+  },
+  {
+    "quantity": 2,
+    "type": "ex",
+    "orientation": "z",
+    "deprecated": false,
+    "location": [339.5, 99, -161]
+  },
+  {
+    "quantity": 2,
+    "type": "ex",
+    "orientation": "z",
+    "deprecated": false,
+    "location": [339.5, 99, -161]
+  },
+  {
+    "quantity": 1,
+    "type": "ex",
+    "orientation": "z",
+    "deprecated": false,
+    "location": [338, 99, -164]
+  },
+  {
+    "quantity": 1,
+    "type": "ex",
+    "orientation": "x",
+    "deprecated": false,
+    "location": [-63, 103, -132]
+  },
+  {
+    "quantity": 1,
+    "type": "conn",
+    "orientation": "z",
+    "deprecated": false,
+    "location": [-359.5, 81, 219]
+  },
+  {
+    "quantity": 1,
+    "type": "conn",
+    "orientation": "z",
+    "deprecated": false,
+    "location": [-364.5, 90, 232]
+  },
+  {
+    "quantity": 1,
+    "type": "conn",
+    "orientation": "x",
+    "deprecated": false,
+    "location": [-378, 103, 236.5]
+  },
+  {
+    "quantity": 1,
+    "type": "conn",
+    "orientation": "x",
+    "deprecated": false,
+    "location": [-379, 111, 300.5]
+  },
+  {
+    "quantity": 1,
+    "type": "conn",
+    "orientation": "x",
+    "deprecated": false,
+    "location": [-331, 108, 283.5]
   }
 ]
