@@ -1,5 +1,11 @@
-import { OrthographicCamera, type WebGLRenderer, Vector3 } from 'three';
-import { MapControls } from 'three/addons/controls/MapControls.js';
+import {
+  OrthographicCamera,
+  type WebGLRenderer,
+  Vector3,
+  MOUSE,
+  TOUCH,
+} from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import {
   autoRotateSpeed,
   guiScaleSize,
@@ -9,7 +15,7 @@ import {
 import { WorldData } from './mapScene.types';
 
 export let camera: OrthographicCamera;
-export let cameraControls: MapControls;
+export let cameraControls: OrbitControls;
 let lastZoom: number;
 let initialCameraPosition: Vector3;
 let scaleNumberElem: HTMLElement | null;
@@ -26,7 +32,14 @@ export function setupCamera() {
 }
 
 export function setupCameraControls(renderer: WebGLRenderer) {
-  cameraControls = new MapControls(camera, renderer.domElement);
+  cameraControls = new OrbitControls(camera, renderer.domElement);
+  cameraControls.screenSpacePanning = false;
+  cameraControls.mouseButtons = {
+    LEFT: MOUSE.PAN,
+    MIDDLE: MOUSE.DOLLY,
+    RIGHT: MOUSE.ROTATE,
+  };
+  cameraControls.touches = { ONE: TOUCH.PAN, TWO: TOUCH.DOLLY_ROTATE };
   cameraControls.enableDamping = false;
   cameraControls.autoRotateSpeed = autoRotateSpeed;
 
