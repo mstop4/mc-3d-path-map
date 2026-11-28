@@ -35,7 +35,7 @@ const materials: MaterialDefinitions = {
       const colourInt = parseInt(defaultPathProps[pathKey].colour, 16);
       lineMaterials[pathKey] = {
         color: colourInt,
-        linewidth: 0.0025,
+        linewidth: 2.5,
         dashed: false,
       };
     }
@@ -46,7 +46,7 @@ const materials: MaterialDefinitions = {
       const colourInt = parseInt(cbfColour, 16);
       lineMaterials[`cb_${pathKey}`] = {
         color: colourInt,
-        linewidth: 0.0025,
+        linewidth: 2.5,
         dashed: cbfIsDashed,
         dashScale: 0.5,
       };
@@ -55,7 +55,7 @@ const materials: MaterialDefinitions = {
     // Parse simple path palette
     for (const pathKey in simplePathProps) {
       const colourInt = parseInt(simplePathProps[pathKey].colour, 16);
-      lineMaterials[pathKey] = { color: colourInt, linewidth: 0.0025 };
+      lineMaterials[pathKey] = { color: colourInt, linewidth: 2.5 };
     }
 
     return lineMaterials;
